@@ -1,0 +1,4 @@
+Vend is a cloud-based POS software for all size of retailers. Vend POS is specially designed to work on multiple devices such as PCs, Macs, and iPads. It can help you to manage, sell, report, and grow your retail business. We at Omnichannel Commerce providing Vendhq integration with Magento, WooCommerce, Shopify, Nopcommerce, Opencart, Amazon, eBay, Farfetch, and Souq. The integration enabled 2-ways auto synchronization that is, upload Vend inventories to eCommerce and download online orders information into Vend system.
+
+If you are looking for Vend eCommerce integration, Kindly send your query - sales@omnichannelcommerce.biz
+https://www.omnichannelcommerce.biz/vend-ecommerce-integration/
